@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Permission Internet untuk browser -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Booking Trip Bali"
+        android:theme="@style/Theme.AppCompat.Light.DarkActionBar">
+
+        <!-- HOME ACTIVITY - LAUNCHER UTAMA -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- MAIN ACTIVITY - FORM BOOKING -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- RESULT ACTIVITY - HASIL BOOKING -->
+        <activity
+            android:name=".ResultActivity"
+            android:exported="false" />
+
+        <!-- SPLASH ACTIVITY - OPTIONAL (Auto 3 detik ke Home) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AppCompat.NoActionBar" />
+
+    </application>
+</manifest>

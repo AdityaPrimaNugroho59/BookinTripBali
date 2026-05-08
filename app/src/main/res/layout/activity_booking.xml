@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BOOKING TRIP BALI"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#1E293B"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 1. IMAGE (arahkan ke browser) -->
+
+        <!-- 2. DATA DIRI (EditText) -->
+        <ImageView
+            android:id="@+id/ivTripImage"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginBottom="20dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/tpb" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Identitas Anda"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1E293B"
+            android:layout_marginBottom="15dp" />
+
+        <EditText
+            android:id="@+id/etNama"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Nama Lengkap *"
+            android:padding="15dp"
+            android:background="#E2E8F0"
+            android:layout_marginBottom="15dp" />
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Email *"
+            android:inputType="textEmailAddress"
+            android:padding="15dp"
+            android:background="#E2E8F0"
+            android:layout_marginBottom="15dp" />
+
+        <EditText
+            android:id="@+id/etPhone"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="No. HP *"
+            android:inputType="phone"
+            android:padding="15dp"
+            android:background="#E2E8F0"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 3. SPINNER PAKET TRIP -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text=" PILIHAN PAKET TRIP"
+            android:textColor="#1E293B"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerPaket"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="#E2E8F0"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 4. RADIO BUTTON PENGINAPAN -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="JENIS PENGINAPAN"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1E293B"
+            android:layout_marginBottom="15dp" />
+
+        <RadioGroup
+            android:id="@+id/rgPenginapan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/rbHotel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hotel Bintang 3"
+                android:textSize="16sp"
+                android:layout_marginBottom="10dp" />
+
+            <RadioButton
+                android:id="@+id/rbResort"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Resort Pantai"
+                android:textSize="16sp" />
+
+        </RadioGroup>
+
+        <!-- 5. CHECKBOX SARAPAN -->
+        <CheckBox
+            android:id="@+id/cbSarapan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Termasuk Sarapan Pagi"
+            android:textSize="16sp"
+            android:layout_marginBottom="30dp" />
+
+        <!-- 6. BUTTON BOOKING -->
+        <Button
+            android:id="@+id/btnBooking"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="BOOKING"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="#059669"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>

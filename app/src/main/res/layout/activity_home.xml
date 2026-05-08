@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=" DESTINASI BALI"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#1E293B"
+            android:gravity="center"
+            android:layout_marginBottom="30dp" />
+
+        <!-- Wisata 1: Pulau Komodo -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E2E8F0"
+            android:padding="20dp"
+            android:layout_marginBottom="20dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:src="@drawable/pdw"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="15dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PANTAI PANDAWA"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pantai Pandaaw: pasir putih, air jernih, tebing karst indah. "
+                android:textSize="16sp"
+                android:textColor="#64748B"
+                android:layout_marginBottom="20dp" />
+
+            <Button
+                android:id="@+id/btnpandawa"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="🌐 LIHAT DETAIL"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="#3B82F6"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+
+        <!-- Wisata 2: Pink Beach -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E2E8F0"
+            android:padding="20dp"
+            android:layout_marginBottom="20dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:src="@drawable/lot"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="15dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="TANAH LOT"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tanah Lot: pura ikonik di laut, sunset spektakuler Bali. "
+                android:textSize="16sp"
+                android:textColor="#64748B"
+                android:layout_marginBottom="20dp" />
+
+            <Button
+                android:id="@+id/btnTanahLot"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="🌐 LIHAT DETAIL"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="#3B82F6"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+
+        <!-- Wisata 3: Pulau Padar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E2E8F0"
+            android:padding="20dp"
+            android:layout_marginBottom="30dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:src="@drawable/gb"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="15dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="GUNUNG BATUR"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gunung Batur: gunung berapi aktif, danau caldera indah Kintamani Bali."
+                android:textSize="16sp"
+                android:textColor="#64748B"
+                android:layout_marginBottom="20dp" />
+
+            <Button
+                android:id="@+id/btnGunungBatur"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="🌐 LIHAT DETAIL"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="#3B82F6"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+
+        <!-- Button Booking -->
+        <Button
+            android:id="@+id/btnBooking"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="✈️ MULAI BOOKING TRIP"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="#059669"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+</ScrollView>
